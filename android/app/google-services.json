@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "235409450953",
+    "project_id": "notificacionesturismo",
+    "storage_bucket": "notificacionesturismo.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:235409450953:android:e90a668d024194203caa18",
+        "android_client_info": {
+          "package_name": "com.example.turismo_notifications"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCv387x-ghHLnGk-Pr_HMlblPMnRuhMWZY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
